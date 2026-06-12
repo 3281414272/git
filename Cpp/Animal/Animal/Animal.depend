@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1764150711 source:d:\code\cpp\animal\animal.cpp
+	"Animal.h"
+	<iostream>
+
+1764150711 d:\code\cpp\animal\animal.h
+	<string>
+
+1764150778 source:d:\code\cpp\animal\dog.cpp
+	"Dog.h"
+	<iostream>
+
+1764150711 d:\code\cpp\animal\dog.h
+	"Animal.h"
+	<string>
+
+1764150813 source:d:\code\cpp\animal\main.cpp
+	"Dog.h"
+	"Owner.h"
+	<iostream>
+
+1764150453 d:\code\cpp\animal\owner.h
+	"Dog.h"
+	<string>
+
+1764150778 source:d:\code\cpp\animal\owner.cpp
+	"Owner.h"
+	<iostream>
+
